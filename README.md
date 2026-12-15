@@ -27,6 +27,8 @@ Studio video pendek vertikal berbasis AI (React + Vite + TypeScript + Express + 
    ```bash
    cp .env.example .env
    ```
+   - `APP_TYPE=development` & `VITE_APP_TYPE=development`: Login menggunakan username/email + password (`ADMIN_EMAIL` / `ADMIN_PASS`) tanpa Google OAuth.
+   - `APP_TYPE=production` & `VITE_APP_TYPE=production`: Login hanya menggunakan Google OAuth.
 2. Install dependensi:
    ```bash
    npm install
