@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
-import { ShieldCheck, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import {
   apiFetch,
   buildGoogleAuthStartUrl,
@@ -20,6 +20,8 @@ interface LoginPageProps {
   onGoLegal: (page: 'privacy' | 'terms') => void;
   onBackLanding: () => void;
 }
+
+const isDevApp = import.meta.env.VITE_APP_TYPE === 'development';
 
 function isInAppBrowser(): boolean {
   const ua = navigator.userAgent || '';
@@ -58,6 +60,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   const authCardRef = useRef<HTMLElement | null>(null);
   const [loading, setLoading] = useState(false);
   const [devLoading, setDevLoading] = useState(false);
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
+  const [formError, setFormError] = useState('');
 
   useEffect(() => {
     const scope = authCardRef.current;
@@ -92,7 +97,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
     return () => ctx.revert();
   }, []);
 
-  if (isInAppBrowser()) {
+  if (!isDevApp && isInAppBrowser()) {
     const targetUrl = new URL(window.location.href);
     const offer = getStoredOfferCode();
     const ref = getStoredRefCode();
@@ -135,10 +140,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({
     );
   }
 
-  const title = isTrialIntent ? 'Daftar gratis' : 'Masuk ke studio';
-  const subtitle = isTrialIntent
-    ? 'Mulai dengan 2 credit gratis untuk membuat video animasi pertamamu dengan akun Google.'
-    : 'Lanjutkan proyek animasi yang sudah kamu buat dengan akun Google.';
+  const title = isDevApp
+    ? 'Masuk ke studio'
+    : isTrialIntent
+      ? 'Daftar gratis'
+      : 'Masuk ke studio';
+  const subtitle = isDevApp
+    ? 'Masukkan username atau email dan password untuk masuk ke mode development.'
+    : isTrialIntent
+      ? 'Mulai dengan 2 credit gratis untuk membuat video animasi pertamamu dengan akun Google.'
+      : 'Lanjutkan proyek animasi yang sudah kamu buat dengan akun Google.';
 
   const handleGoogleLogin = async () => {
     if (loading || devLoading) return;
@@ -156,17 +167,27 @@ export const LoginPage: React.FC<LoginPageProps> = ({
     }
   };
 
-  const handleDevAdminLogin = async () => {
+  const handleDevPasswordLogin = async (e: React.FormEvent) => {
+    e.preventDefault();
     if (devLoading || loading) return;
+    const trimmedEmail = username.trim();
+    if (!trimmedEmail || !password) {
+      setFormError('Username/email dan password wajib diisi.');
+      return;
+    }
+    setFormError('');
     setDevLoading(true);
     try {
       const res = await apiFetch<{ token: string; account: AccountInfo }>('/api/auth/dev-admin', {
         method: 'POST',
+        body: JSON.stringify({ email: trimmedEmail, password }),
       });
       setAuthToken(res.token);
       onSuccess(res.account, false);
     } catch (err) {
-      pushToast(err instanceof Error ? err.message : 'Login admin dev gagal.', 'error');
+      const msg = err instanceof Error ? err.message : 'Login gagal. Periksa username/email dan password.';
+      setFormError(msg);
+      pushToast(msg, 'error');
     } finally {
       setDevLoading(false);
     }
@@ -200,36 +221,71 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             {subtitle}
           </p>
 
-          {authError && (
+          {(authError || formError) && (
             <div data-auth-enter className="account-auth-error" role="alert">
-              {authError}
+              {formError || authError}
             </div>
           )}
 
-          <RecaptchaWidget />
+          {isDevApp ? (
+            <form data-auth-enter className="mt-5 grid gap-3.5 text-left" onSubmit={(e) => void handleDevPasswordLogin(e)}>
+              <label className="field-label m-0">
+                Username atau Email
+                <input
+                  type="text"
+                  autoComplete="username"
+                  className="field w-full"
+                  placeholder="admin@gerakin.local"
+                  value={username}
+                  onChange={(e) => {
+                    setUsername(e.target.value);
+                    if (formError) setFormError('');
+                  }}
+                  disabled={devLoading}
+                  required
+                />
+              </label>
 
-          <button
-            data-auth-enter
-            type="button"
-            disabled={loading || devLoading}
-            onClick={() => void handleGoogleLogin()}
-            className={`account-google-btn ${RECAPTCHA_SITE_KEY ? 'mt-3' : 'mt-6'}`}
-          >
-            <GoogleIcon />
-            <span>{loading ? 'Mengarahkan ke Google…' : 'Lanjut dengan Google'}</span>
-          </button>
+              <label className="field-label m-0">
+                Password
+                <input
+                  type="password"
+                  autoComplete="current-password"
+                  className="field w-full"
+                  placeholder="••••••••"
+                  value={password}
+                  onChange={(e) => {
+                    setPassword(e.target.value);
+                    if (formError) setFormError('');
+                  }}
+                  disabled={devLoading}
+                  required
+                />
+              </label>
 
-          {import.meta.env.DEV && (
-            <button
-              data-auth-enter
-              type="button"
-              disabled={loading || devLoading}
-              onClick={() => void handleDevAdminLogin()}
-              className="account-dev-admin-btn"
-            >
-              <ShieldCheck className="size-4 shrink-0" aria-hidden="true" />
-              <span>{devLoading ? 'Masuk sebagai Admin…' : 'Login Admin (Dev)'}</span>
-            </button>
+              <button
+                type="submit"
+                disabled={devLoading}
+                className="btn-primary w-full justify-center mt-1"
+              >
+                {devLoading ? 'Memproses…' : 'Masuk'}
+              </button>
+            </form>
+          ) : (
+            <>
+              <RecaptchaWidget />
+
+              <button
+                data-auth-enter
+                type="button"
+                disabled={loading}
+                onClick={() => void handleGoogleLogin()}
+                className={`account-google-btn ${RECAPTCHA_SITE_KEY ? 'mt-3' : 'mt-6'}`}
+              >
+                <GoogleIcon />
+                <span>{loading ? 'Mengarahkan ke Google…' : 'Lanjut dengan Google'}</span>
+              </button>
+            </>
           )}
         </div>
 

@@ -38,6 +38,7 @@ import {
 import type { ProjectData, SceneItem, StyleCard } from '../src/types/gerakin.ts';
 
 const PORT = Number(process.env.PORT || 4318);
+const APP_TYPE = (process.env.APP_TYPE || 'development').trim().toLowerCase();
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 const MIME_TYPES: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -826,6 +827,11 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (pathname === '/api/auth/google/start' && method === 'GET') {
+      if (APP_TYPE === 'development') {
+        return sendJson(res, 403, {
+          error: 'Login Google dinonaktifkan di mode development.',
+        });
+      }
       pruneExpiredOAuthStates();
       const returnOrigin = resolveAllowedOrigin(url.searchParams.get('origin'));
       const { clientId, clientSecret, redirectUri } = getGoogleOAuthConfig();
@@ -1032,13 +1038,33 @@ const server = http.createServer(async (req, res) => {
       }
     }
 
-    if (pathname === '/api/auth/dev-admin' && method === 'POST') {
-      if (process.env.NODE_ENV === 'production') {
+    if ((pathname === '/api/auth/dev-admin' || pathname === '/api/auth/login') && method === 'POST') {
+      if (APP_TYPE !== 'development') {
         return sendJson(res, 403, {
-          error: 'Login admin dev hanya tersedia di lingkungan development.',
+          error: 'Login username/password hanya tersedia di mode development.',
         });
       }
+      const body = await readBody(req);
       const adminEmail = (process.env.ADMIN_EMAIL || DEFAULT_ADMIN_EMAIL).trim().toLowerCase();
+      const adminPass = process.env.ADMIN_PASS || 'admin123';
+      const adminPrefix = adminEmail.split('@')[0];
+
+      const hasCredentials =
+        pathname === '/api/auth/login' ||
+        body.username !== undefined ||
+        body.email !== undefined ||
+        body.password !== undefined;
+
+      if (hasCredentials) {
+        const identifier = String(body.username ?? body.email ?? '').trim().toLowerCase();
+        const password = String(body.password ?? '');
+        const validUser =
+          identifier === adminEmail || identifier === 'admin' || identifier === adminPrefix;
+        if (!validUser || password !== adminPass) {
+          return sendJson(res, 401, { error: 'Username/email atau password salah.' });
+        }
+      }
+
       const upsert = await pool.query<ProfileRow>(
         `INSERT INTO profiles (email, name, plan_slug, status, role, expires_at, credits, token_balance, notes)
          VALUES ($1, 'Admin Pemilik', 'lifetime', 'active', 'admin', NULL, 999999, 9999999, '[admin] no limit')
@@ -1057,9 +1083,11 @@ const server = http.createServer(async (req, res) => {
       const clientIp = getClientIp(req);
       const token = await issueSession(profile.user_id, clientIp);
       if (clientIp) profile.last_login_ip = clientIp;
+      const accountPayload = await getAccountPayload(profile);
       return sendJson(res, 200, {
         token,
-        account: await getAccountPayload(profile),
+        user: accountPayload,
+        account: accountPayload,
       });
     }
 
