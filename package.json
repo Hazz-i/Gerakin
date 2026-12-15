@@ -1,0 +1,47 @@
+{
+  "name": "gerakin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/dev.ts",
+    "dev:web": "vite",
+    "dev:api": "tsx server/dev.ts --api-only",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:prompts": "tsx scripts/check-prompts.ts",
+    "typecheck": "tsc --noEmit",
+    "migrate": "tsx server/migrate.ts",
+    "seed": "tsx server/seed.ts",
+    "render:previews": "node --import tsx scripts/render-previews.cjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "dotenv": "^16.4.7",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.91.0",
+    "mediabunny": "^1.66.7",
+    "pg": "^8.14.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hot-toast": "^2.6.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@types/node": "^22.13.10",
+    "@types/pg": "^8.11.11",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.7.1",
+    "node-web-audio-api": "^2.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}

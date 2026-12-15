@@ -1,0 +1,553 @@
+/* ==========================================================================
+   Gerakin Design Tokens — Ember Glassmorphism & Liquid Glass
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+
+  /* Core Gerakin Ember Palette */
+  --website-canvas: #0c0c0d;
+  --website-surface: #191818;
+  --website-elevated: #272524;
+  --website-primary: #d25314;
+  --website-primary-hover: #be480f;
+  --website-primary-active: #a53e0c;
+  --website-on-primary: #ffffff;
+  --website-secondary: #ff6b2b;
+  --website-danger: #ef4444;
+  --website-ink: #faf7f4;
+  --website-ink-strong: #fff9f4;
+  --website-muted: #bcb6b1;
+  --website-subtle: #a69f99;
+  --website-accent-text: #ffa66a;
+  --website-accent-soft: rgb(255 126 51 / 0.12);
+  --website-accent-border: rgb(255 126 51 / 0.34);
+  --website-code: #7dd3fc;
+  --website-code-bg: #111010;
+  --website-border: rgb(255 126 51 / 0.12);
+  --website-border-strong: rgb(255 255 255 / 0.18);
+  --website-subtle-bg: rgb(255 255 255 / 0.03);
+  --website-subtle-hover: rgb(255 255 255 / 0.06);
+  --website-control-bg: rgb(28 26 25 / 0.96);
+  --website-control-hover: rgb(43 39 36 / 0.98);
+  --website-input-bg: #151414;
+  --website-input-focus-bg: #201d1b;
+  --website-placeholder: #99928d;
+  --website-white-rgb: 255 255 255;
+  --website-canvas-rgb: 12 12 13;
+  --website-surface-rgb: 25 24 24;
+  --website-shadow-rgb: 0 0 0;
+  --website-primary-rgb: 255 126 51;
+
+  /* Unified Clean Solid Surface Tokens */
+  --glass-bg: var(--website-surface);
+  --glass-bg-subtle: var(--website-surface);
+  --glass-bg-raised: var(--website-elevated);
+  --glass-bg-strong: var(--website-surface);
+  --glass-bg-control: var(--website-elevated);
+  --glass-bg-hover: #322f2d;
+  --glass-blur: none;
+  --glass-blur-sm: none;
+  --glass-blur-lg: none;
+  --glass-border: rgb(255 255 255 / 0.12);
+  --glass-border-hover: rgb(255 255 255 / 0.22);
+  --glass-border-accent: rgb(255 126 51 / 0.46);
+  --glass-rim: none;
+  --glass-rim-strong: none;
+  --glass-sheen: none;
+  --glass-shadow: 0 4px 16px rgb(0 0 0 / 0.24);
+  --glass-shadow-hover: 0 8px 24px rgb(0 0 0 / 0.32);
+  --glass-shadow-control: none;
+  --glass-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Mapped Gerakin Semantic Tokens (used across Studio, Admin, Affiliate, Modals) */
+  --gerak: var(--website-primary);
+  --gerak-dark: var(--website-accent-text);
+  --gerak-glow: rgb(var(--website-primary-rgb) / 0.28);
+  --gerak-grad: linear-gradient(180deg, var(--website-primary-hover) 0%, var(--website-primary) 100%);
+  --gerak-soft: var(--website-accent-soft);
+  --gerak-soft-border: var(--website-accent-border);
+  --sunny: #facc15;
+  --sunny-soft: rgb(250 204 21 / 0.14);
+  --teal: #34d399;
+  --teal-bright: #34d399;
+  --teal-soft: rgb(52 211 153 / 0.14);
+  --lilac: #a78bfa;
+  --danger: #f87171;
+  --danger-bright: #fca5a5;
+  --danger-soft: rgb(239 68 68 / 0.14);
+
+  --ink: var(--website-ink);
+  --ink-muted: var(--website-muted);
+  --night-text: var(--website-ink);
+  --night-muted: var(--website-muted);
+  --eyebrow-dark: var(--website-accent-text);
+
+  --glass-light-thin: var(--glass-bg-subtle);
+  --glass-light: var(--glass-bg);
+  --glass-light-thick: var(--glass-bg-strong);
+  --glass-light-border: var(--glass-border);
+  --glass-light-shadow: var(--glass-shadow);
+  --glass-light-field: var(--website-input-bg);
+  --glass-light-field-focus: var(--website-input-focus-bg);
+  --glass-light-divider: var(--website-border-strong);
+
+  --glass-dark-thin: var(--glass-bg-subtle);
+  --glass-dark: var(--glass-bg);
+  --glass-dark-thick: var(--glass-bg-strong);
+  --glass-dark-border: var(--glass-border);
+  --glass-dark-shadow: var(--glass-shadow);
+  --glass-dark-field: var(--website-input-bg);
+  --glass-dark-field-focus: var(--website-input-focus-bg);
+  --glass-dark-divider: rgb(255 255 255 / 0.1);
+  --glass-row-bg: rgb(255 255 255 / 0.04);
+  --glass-row-hover: rgb(255 255 255 / 0.08);
+  --overlay-bg: rgb(8 7 6 / 0.72);
+  --qr-surface: #ffffff;
+
+  --blur-thin: var(--glass-blur-sm);
+  --blur: var(--glass-blur);
+  --blur-thick: var(--glass-blur-lg);
+
+  /* Shape & Spacing */
+  --r-xl: 24px;
+  --r-lg: 18px;
+  --r-md: 14px;
+  --r-sm: 12px;
+  --r-xs: 10px;
+  --r-phone: 36px;
+  --r-pill: 999px;
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-7: 32px;
+  --sp-8: 40px;
+  --sp-9: 56px;
+  --sp-10: 72px;
+  --sp-11: 96px;
+
+  /* Typography — Geist Variable */
+  --font-display: "Geist Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-ui: "Geist Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-hand: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 180ms;
+  --t-med: 260ms;
+  --focus-ring: 0 0 0 2px var(--website-primary);
+  --focus-ring-field: 0 0 0 3px rgb(var(--website-primary-rgb) / 0.16);
+
+  /* Background */
+  --bg-day: var(--website-canvas);
+  --bg-night: var(--website-canvas);
+}
+
+/* ==========================================================================
+   Light Theme — Gerakin Warm Light Glass
+   ========================================================================== */
+html.light {
+  color-scheme: light;
+  --website-canvas: #fbf8f5;
+  --website-surface: #ffffff;
+  --website-elevated: #f1eae5;
+  --website-primary: #ae3f04;
+  --website-primary-hover: #973809;
+  --website-primary-active: #782a00;
+  --website-on-primary: #ffffff;
+  --website-ink: #231d19;
+  --website-ink-strong: #322a25;
+  --website-muted: #655b55;
+  --website-subtle: #766960;
+  --website-accent-text: #ae3f04;
+  --website-accent-soft: rgb(174 63 4 / 0.1);
+  --website-accent-border: rgb(174 63 4 / 0.28);
+  --website-border: rgb(36 27 22 / 0.11);
+  --website-border-strong: rgb(36 27 22 / 0.18);
+  --website-subtle-bg: rgb(36 27 22 / 0.035);
+  --website-subtle-hover: rgb(36 27 22 / 0.065);
+  --website-control-bg: rgb(255 255 255 / 0.62);
+  --website-control-hover: rgb(255 255 255 / 0.85);
+  --website-input-bg: rgb(255 255 255 / 0.86);
+  --website-input-focus-bg: #ffffff;
+  --website-code: #0369a1;
+  --website-code-bg: #f1eae5;
+  --website-placeholder: #766960;
+  --website-white-rgb: 36 27 22;
+  --website-canvas-rgb: 251 248 245;
+  --website-surface-rgb: 255 255 255;
+  --website-shadow-rgb: 36 27 22;
+  --website-primary-rgb: 174 63 4;
+
+  --glass-bg: #ffffff;
+  --glass-bg-subtle: #ffffff;
+  --glass-bg-raised: #f6f1ec;
+  --glass-bg-strong: #ffffff;
+  --glass-bg-control: #f4efe9;
+  --glass-bg-hover: #ebe4dc;
+  --glass-border: rgb(36 27 22 / 0.12);
+  --glass-border-hover: rgb(36 27 22 / 0.22);
+  --glass-border-accent: rgb(174 63 4 / 0.34);
+  --glass-rim: none;
+  --glass-rim-strong: none;
+  --glass-sheen: none;
+  --glass-shadow: 0 4px 16px rgb(36 27 22 / 0.06);
+  --glass-shadow-hover: 0 8px 24px rgb(36 27 22 / 0.1);
+  --glass-shadow-control: none;
+
+  --danger: #dc2626;
+  --danger-bright: #b91c1c;
+  --teal: #0f766e;
+  --teal-bright: #0f766e;
+  --glass-row-bg: rgb(36 27 22 / 0.035);
+  --glass-row-hover: rgb(36 27 22 / 0.07);
+  --glass-dark-divider: rgb(36 27 22 / 0.11);
+  --overlay-bg: rgb(23 18 15 / 0.42);
+}
+
+/* ==========================================================================
+   Unified Clean Solid Surfaces
+   ========================================================================== */
+.glass,
+.glass-card {
+  position: relative;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--glass-border);
+  background-color: var(--website-surface);
+  box-shadow: var(--glass-shadow);
+  transition:
+    transform 240ms var(--glass-ease),
+    border-color 220ms var(--glass-ease),
+    background-color 220ms var(--glass-ease),
+    box-shadow 240ms var(--glass-ease);
+}
+
+.glass-panel,
+.glass-thick {
+  position: relative;
+  border-radius: var(--r-xl);
+  border: 1px solid var(--glass-border);
+  background-color: var(--website-surface);
+  box-shadow: var(--glass-shadow);
+  transition:
+    border-color 220ms var(--glass-ease),
+    background-color 220ms var(--glass-ease),
+    box-shadow 240ms var(--glass-ease);
+}
+
+.glass-thin,
+.glass-control {
+  position: relative;
+  border-radius: var(--r-md);
+  border: 1px solid var(--glass-border);
+  background-color: var(--website-surface);
+  transition:
+    transform 200ms var(--glass-ease),
+    border-color 200ms var(--glass-ease),
+    background-color 200ms var(--glass-ease),
+    box-shadow 200ms var(--glass-ease);
+}
+
+.glass-flat {
+  border-radius: var(--r-md);
+  border: 1px solid var(--website-border);
+  background-color: var(--website-surface);
+}
+
+.glass-liquid::before {
+  content: none;
+}
+html.light .glass-liquid::before {
+  content: none;
+}
+
+/* ==========================================================================
+   Clean Solid Buttons & Controls
+   ========================================================================== */
+.liquid-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  border-radius: 10px;
+  border: 1px solid var(--glass-border);
+  font: 600 13.5px/1.2 var(--font-ui);
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color 180ms var(--glass-ease),
+    border-color 180ms var(--glass-ease),
+    color 180ms var(--glass-ease);
+}
+
+.liquid-button--primary {
+  min-height: 40px;
+  padding: 0 20px;
+  border-color: var(--website-primary);
+  background-color: var(--website-primary);
+  color: var(--website-on-primary);
+}
+.liquid-button--primary:hover:not(:disabled) {
+  border-color: var(--website-primary-hover);
+  background-color: var(--website-primary-hover);
+}
+
+.liquid-button--outline,
+.liquid-button--secondary {
+  min-height: 40px;
+  padding: 0 20px;
+  border-color: var(--glass-border);
+  background-color: var(--website-surface);
+  color: var(--website-ink);
+}
+.liquid-button--outline:hover:not(:disabled),
+.liquid-button--secondary:hover:not(:disabled) {
+  border-color: var(--glass-border-hover);
+  background-color: var(--website-elevated);
+}
+
+.liquid-button--ghost {
+  min-height: 40px;
+  padding: 0 14px;
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--website-muted);
+}
+.liquid-button--ghost:hover:not(:disabled) {
+  border-color: var(--glass-border);
+  background-color: var(--glass-bg-control);
+  color: var(--website-ink);
+}
+
+.liquid-button--sm {
+  min-height: 36px;
+  padding: 0 16px;
+  font-size: 12.5px;
+}
+
+.liquid-button[data-liquid-pressed="true"] {
+  background-color: var(--website-elevated);
+}
+.liquid-button--primary[data-liquid-pressed="true"] {
+  background-color: var(--website-primary-active);
+}
+.liquid-button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+
+/* Standard Gerakin Button Classes (clean flat/solid controls, compact 34px height) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: var(--website-primary);
+  background-image: none;
+  color: #ffffff;
+  font: 600 13px/1 var(--font-ui);
+  border: 1px solid var(--website-primary);
+  border-radius: 10px;
+  padding: 0 14px;
+  min-height: 34px;
+  cursor: pointer;
+  box-shadow: none;
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease), filter var(--t-fast) var(--ease);
+  text-decoration: none;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--website-primary-hover);
+  border-color: var(--website-primary-hover);
+  color: #ffffff;
+  transform: none;
+  box-shadow: none;
+}
+.btn-primary:active:not(:disabled) {
+  background: var(--website-primary-active);
+  color: #ffffff;
+  transform: none;
+}
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background-color: var(--website-surface);
+  background-image: none;
+  color: var(--website-ink);
+  font: 600 13px/1 var(--font-ui);
+  border: 1px solid hsl(var(--border));
+  border-radius: 10px;
+  padding: 0 14px;
+  min-height: 34px;
+  cursor: pointer;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+  text-decoration: none;
+}
+.btn-glass:hover:not(:disabled) {
+  background-color: var(--website-elevated);
+  border-color: var(--glass-border-hover);
+  transform: none;
+}
+.btn-glass:active:not(:disabled) {
+  transform: none;
+}
+.btn-glass:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-1);
+  background: transparent;
+  color: var(--website-accent-text);
+  font: 600 13.5px/1.2 var(--font-ui);
+  border: 0;
+  border-radius: var(--r-pill);
+  padding: 8px 12px;
+  min-height: 38px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+.btn-ghost:hover:not(:disabled) {
+  background-color: var(--glass-bg-control);
+  color: var(--website-ink);
+}
+
+.btn-danger,
+.btn-destructive {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #dc2626;
+  color: #ffffff;
+  border: 1px solid #dc2626;
+  border-radius: 10px;
+  padding: 0 14px;
+  min-height: 34px;
+  font: 600 13px/1 var(--font-ui);
+  cursor: pointer;
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+}
+.btn-danger:hover:not(:disabled),
+.btn-destructive:hover:not(:disabled) {
+  background: #b91c1c;
+  border-color: #b91c1c;
+}
+.btn-danger:disabled,
+.btn-destructive:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--glass-border);
+  background-color: var(--website-surface);
+  color: var(--website-ink);
+  cursor: pointer;
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+}
+.btn-icon:hover:not(:disabled) {
+  background-color: var(--website-elevated);
+  border-color: var(--glass-border-hover);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  min-height: 36px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--glass-border);
+  background-color: var(--website-surface);
+  color: var(--website-muted);
+  font: 600 13px/1.2 var(--font-ui);
+  cursor: pointer;
+  transition: all var(--t-fast) var(--ease);
+  white-space: nowrap;
+}
+.chip:hover:not(:disabled) {
+  color: var(--website-ink);
+  border-color: var(--glass-border-hover);
+  background-color: var(--website-elevated);
+}
+.chip.active,
+.chip[aria-pressed="true"] {
+  background: var(--website-primary);
+  border-color: var(--website-primary);
+  color: var(--website-on-primary);
+}
+.chip:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--website-primary);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   View Transitions Radial Theme Ripple
+   ========================================================================== */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+@media (max-width: 640px) {
+  .btn-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+  }
+}
+
+.perf-mode .glass,
+.perf-mode .glass-card,
+.perf-mode .glass-thin,
+.perf-mode .glass-thick,
+.perf-mode .glass-panel {
+  background-color: var(--website-surface);
+}

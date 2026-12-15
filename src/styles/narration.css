@@ -1,0 +1,279 @@
+/* ==========================================================================
+   Narration Cards — Orange & Obsidian Liquid Glass (Container-Query Grid)
+   Structure:
+   .narration-wrap
+     > .narration-grid
+       > article.narration-card.glass-flat
+         > header
+         > label (narasi textarea)
+         > .scene-fields > 4 label (input/select, 2x2)
+         > label (visual textarea)
+   ========================================================================== */
+
+.narration-wrap {
+  --nar-orange: #ff6b1a;
+  --nar-orange-bright: #ff8c42;
+  --nar-orange-rgb: 255 107 26;
+  --nar-bg: color-mix(in srgb, var(--website-surface) 94%, transparent);
+  --nar-bg-hover: var(--website-surface);
+  --nar-field-bg: var(--website-input-bg, rgb(8 8 10 / 0.84));
+  --nar-field-focus: var(--website-input-bg, rgb(14 12 11 / 0.96));
+  --nar-ink: var(--website-ink);
+  --nar-muted: var(--website-muted);
+  --nar-border: hsl(var(--border));
+  --nar-border-accent: var(--glass-border-hover);
+  --nar-rim: inset 0 1px 0 rgb(255 255 255 / 0.06);
+  --nar-sheen: none;
+  --nar-shadow: 0 4px 16px rgb(0 0 0 / 0.22);
+
+  container-type: inline-size;
+  container-name: narration;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+html.light .narration-wrap {
+  --nar-orange: #d94e08;
+  --nar-orange-bright: #ea580c;
+  --nar-orange-rgb: 217 78 8;
+  --nar-bg: #ffffff;
+  --nar-bg-hover: #ffffff;
+  --nar-field-bg: var(--website-input-bg, #ffffff);
+  --nar-field-focus: #ffffff;
+  --nar-ink: var(--website-ink);
+  --nar-muted: var(--website-muted);
+  --nar-border: hsl(var(--border));
+  --nar-border-accent: color-mix(in srgb, var(--website-ink) 26%, hsl(var(--border)));
+  --nar-rim: none;
+  --nar-sheen: none;
+  --nar-shadow: 0 4px 14px rgb(24 20 18 / 0.05), 0 1px 3px rgb(24 20 18 / 0.04);
+}
+
+.narration-wrap *,
+.narration-wrap *::before,
+.narration-wrap *::after {
+  box-sizing: border-box;
+}
+
+/* Responsive 1 -> 2 -> 3 column grid based on panel container width */
+.narration-wrap > .narration-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  width: 100%;
+  min-width: 0;
+  align-items: start;
+}
+
+@container narration (min-width: 560px) {
+  .narration-wrap > .narration-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@container narration (min-width: 880px) {
+  .narration-wrap > .narration-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Liquid Glass Orange-Black Narration Card */
+.narration-wrap > .narration-grid > article.narration-card.glass-flat,
+.studio-body .narration-wrap > .narration-grid > article.narration-card.glass-flat {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--nar-border);
+  background-color: var(--website-surface);
+  color: var(--nar-ink);
+  box-shadow: var(--glass-shadow);
+  overflow: hidden;
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease,
+    box-shadow 220ms ease,
+    transform 220ms ease;
+}
+
+.narration-wrap > .narration-grid > article.narration-card.glass-flat::before {
+  content: none;
+}
+
+.narration-wrap > .narration-grid > article.narration-card.glass-flat:hover {
+  border-color: var(--nar-border-accent);
+  background-color: var(--nar-bg-hover);
+}
+
+.narration-wrap > .narration-grid > article.narration-card.glass-flat:focus-within {
+  border-color: var(--nar-border-accent);
+  box-shadow: var(--nar-shadow);
+}
+
+/* Card Header */
+.narration-card > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--nar-border);
+}
+
+.narration-card > header strong,
+.narration-card > header .badge {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-width: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgb(var(--nar-orange-rgb) / 0.42);
+  background: rgb(var(--nar-orange-rgb) / 0.14);
+  color: var(--nar-orange-bright);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.narration-card > header button {
+  min-width: 0;
+  min-height: 28px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--nar-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+.narration-card > header button:hover {
+  color: var(--nar-ink);
+  background: rgb(var(--nar-orange-rgb) / 0.12);
+  border-color: rgb(var(--nar-orange-rgb) / 0.3);
+}
+
+/* Text Labels & Fields */
+.narration-card label {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  color: var(--nar-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.narration-card :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--nar-border);
+  background-color: var(--nar-field-bg);
+  color: var(--nar-ink);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.45;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.05);
+  transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.narration-card :is(input, select) {
+  min-height: 36px;
+}
+
+.narration-card select {
+  text-overflow: ellipsis;
+}
+
+.narration-card textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+
+.narration-card > label:last-of-type textarea {
+  min-height: 54px;
+}
+
+.narration-card :is(input, textarea)::placeholder {
+  color: var(--nar-muted);
+  opacity: 0.72;
+}
+
+.narration-card :is(input, select, textarea):focus {
+  outline: none;
+  border-color: var(--nar-orange);
+  background-color: var(--nar-field-focus);
+  box-shadow: 0 0 0 2px rgb(var(--nar-orange-rgb) / 0.24);
+}
+
+/* 2x2 Scene Meta Fields Grid */
+.narration-card > .scene-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Ultra-narrow panel safeguard (zero overflow at 260px) */
+@container narration (max-width: 320px) {
+  .narration-wrap > .narration-grid {
+    gap: 10px;
+  }
+
+  .narration-wrap > .narration-grid > article.narration-card.glass-flat,
+  .studio-body .narration-wrap > .narration-grid > article.narration-card.glass-flat {
+    padding: 12px;
+    gap: 10px;
+    border-radius: 14px;
+  }
+
+  .narration-card > .scene-fields {
+    gap: 6px;
+  }
+
+  .narration-card label {
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .narration-card :is(input, select, textarea) {
+    padding: 6px 8px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .narration-card :is(input, select) {
+    min-height: 34px;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .narration-wrap > .narration-grid > article.narration-card.glass-flat,
+  .studio-body .narration-wrap > .narration-grid > article.narration-card.glass-flat {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background-color: var(--nar-field-bg);
+  }
+}

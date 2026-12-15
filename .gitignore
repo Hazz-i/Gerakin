@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+data/
+*.local
+.playwright-mcp/
+preview-tasks/
+Demo-Snapclips-15s.mp4
+*.log

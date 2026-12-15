@@ -1,0 +1,471 @@
+{
+  "scribble3d": [
+    "1. lensa metafora \"ojek online & rute\" · hook berupa skenario \"bayangkan kalau...\" · nada hangat seperti kakak",
+    "2. lensa metafora \"pasar & tawar-menawar\" · hook berupa mitos populer yang dipatahkan · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"cuaca & badai\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada hangat seperti kakak",
+    "4. lensa metafora \"game & naik level\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "5. lensa metafora \"lari maraton\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi"
+  ],
+  "crayon": [
+    "1. lensa metafora \"sepak bola\" · hook berupa tantangan langsung ke penonton · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"sekolah & ujian\" · hook berupa skenario \"bayangkan kalau...\" · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"bengkel & mesin\" · hook berupa percakapan imajiner dengan diri sendiri · nada jenaka tapi ngena",
+    "4. lensa metafora \"gym & angkat beban\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "5. lensa metafora \"kompas & arah\" · hook berupa perintah singkat 1-3 kata · nada blak-blakan tanpa basa-basi"
+  ],
+  "modern": [
+    "1. lensa metafora \"domino\" · hook berupa perintah singkat 1-3 kata · nada serius tapi santai",
+    "2. lensa metafora \"cuaca & badai\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"bangunan & fondasi\" · hook berupa tantangan langsung ke penonton · nada tegas seperti pelatih",
+    "4. lensa metafora \"balon udara\" · hook berupa mitos populer yang dipatahkan · nada serius tapi santai",
+    "5. lensa metafora \"tukang bangunan\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada blak-blakan tanpa basa-basi"
+  ],
+  "cerita": [
+    "1. lensa metafora \"gunung & pendakian\" · hook berupa perintah singkat 1-3 kata · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"kamera & fokus\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "4. lensa metafora \"musik & ritme drum\" · hook berupa mitos populer yang dipatahkan · nada hangat seperti kakak",
+    "5. lensa metafora \"laut & ombak\" · hook berupa skenario \"bayangkan kalau...\" · nada tenang seperti ngobrol malam"
+  ],
+  "futuristik": [
+    "1. lensa metafora \"kamera & fokus\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak",
+    "2. lensa metafora \"es batu & suhu\" · hook berupa angka atau fakta yang mengejutkan · nada tegas seperti pelatih",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tegas seperti pelatih",
+    "4. lensa metafora \"jam pasir & waktu\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "5. lensa metafora \"lalu lintas & lampu merah\" · hook berupa percakapan imajiner dengan diri sendiri · nada tegas seperti pelatih"
+  ],
+  "popart": [
+    "1. lensa metafora \"kamera & fokus\" · hook berupa angka atau fakta yang mengejutkan · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"warung kopi\" · hook berupa pengakuan jujur yang relatable · nada tegas seperti pelatih",
+    "3. lensa metafora \"puzzle & kepingan\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada tegas seperti pelatih",
+    "4. lensa metafora \"bangunan & fondasi\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "5. lensa metafora \"gym & angkat beban\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam"
+  ],
+  "kolase": [
+    "1. lensa metafora \"game & naik level\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"lalu lintas & lampu merah\" · hook berupa angka atau fakta yang mengejutkan · nada tegas seperti pelatih",
+    "3. lensa metafora \"sekolah & ujian\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"kunci & pintu\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"jam pasir & waktu\" · hook berupa skenario \"bayangkan kalau...\" · nada tegas seperti pelatih"
+  ],
+  "papercut": [
+    "1. lensa metafora \"gym & angkat beban\" · hook berupa perintah singkat 1-3 kata · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"mie instan vs masakan rumahan\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai",
+    "3. lensa metafora \"gunung & pendakian\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai",
+    "4. lensa metafora \"warung kopi\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"sekolah & ujian\" · hook berupa percakapan imajiner dengan diri sendiri · nada jenaka tapi ngena"
+  ],
+  "dither": [
+    "1. lensa metafora \"ponsel & notifikasi\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"kereta & stasiun\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa perintah singkat 1-3 kata · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"parasut\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"tukang bangunan\" · hook berupa mitos populer yang dipatahkan · nada hangat seperti kakak"
+  ],
+  "kilat": [
+    "1. lensa metafora \"sepak bola\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada serius tapi santai",
+    "2. lensa metafora \"lilin & korek api\" · hook berupa percakapan imajiner dengan diri sendiri · nada tegas seperti pelatih",
+    "3. lensa metafora \"tukang bangunan\" · hook berupa angka atau fakta yang mengejutkan · nada jenaka tapi ngena",
+    "4. lensa metafora \"menggambar & sketsa\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "5. lensa metafora \"ponsel & notifikasi\" · hook berupa mitos populer yang dipatahkan · nada tegas seperti pelatih"
+  ],
+  "kolab": [
+    "1. lensa metafora \"bengkel & mesin\" · hook berupa pengakuan jujur yang relatable · nada serius tapi santai",
+    "2. lensa metafora \"berkebun & benih\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada hangat seperti kakak",
+    "3. lensa metafora \"gunung & pendakian\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"balon udara\" · hook berupa angka atau fakta yang mengejutkan · nada tegas seperti pelatih",
+    "5. lensa metafora \"sepak bola\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak"
+  ],
+  "monofilm": [
+    "1. lensa metafora \"tukang bangunan\" · hook berupa percakapan imajiner dengan diri sendiri · nada tegas seperti pelatih",
+    "2. lensa metafora \"parasut\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"pesawat kertas\" · hook berupa mitos populer yang dipatahkan · nada serius tapi santai",
+    "4. lensa metafora \"sepak bola\" · hook berupa tantangan langsung ke penonton · nada tegas seperti pelatih",
+    "5. lensa metafora \"perjalanan & peta\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai"
+  ],
+  "siluet": [
+    "1. lensa metafora \"musik & ritme drum\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"jam pasir & waktu\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "3. lensa metafora \"warung kopi\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada serius tapi santai",
+    "4. lensa metafora \"kode & bug\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"kunci & pintu\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai"
+  ],
+  "sketsa": [
+    "1. lensa metafora \"tangga darurat\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "2. lensa metafora \"baterai & HP\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa skenario \"bayangkan kalau...\" · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"pesawat kertas\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "5. lensa metafora \"domino\" · hook berupa pengakuan jujur yang relatable · nada tegas seperti pelatih"
+  ],
+  "arsip": [
+    "1. lensa metafora \"kode & bug\" · hook berupa perintah singkat 1-3 kata · nada jenaka tapi ngena",
+    "2. lensa metafora \"uang receh & celengan\" · hook berupa skenario \"bayangkan kalau...\" · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"laut & ombak\" · hook berupa mitos populer yang dipatahkan · nada hangat seperti kakak",
+    "4. lensa metafora \"jam pasir & waktu\" · hook berupa percakapan imajiner dengan diri sendiri · nada hangat seperti kakak",
+    "5. lensa metafora \"domino\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi"
+  ],
+  "kuas": [
+    "1. lensa metafora \"musik & ritme drum\" · hook berupa pengakuan jujur yang relatable · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"kereta & stasiun\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada serius tapi santai",
+    "3. lensa metafora \"baterai & HP\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada hangat seperti kakak",
+    "4. lensa metafora \"kamera & fokus\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "5. lensa metafora \"ojek online & rute\" · hook berupa tantangan langsung ke penonton · nada blak-blakan tanpa basa-basi"
+  ],
+  "retro": [
+    "1. lensa metafora \"tangga darurat\" · hook berupa tantangan langsung ke penonton · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"domino\" · hook berupa perintah singkat 1-3 kata · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"magnet & tarik-menarik\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "4. lensa metafora \"laut & ombak\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada jenaka tapi ngena",
+    "5. lensa metafora \"menggambar & sketsa\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada blak-blakan tanpa basa-basi"
+  ],
+  "blueprint": [
+    "1. lensa metafora \"gunung & pendakian\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"uang receh & celengan\" · hook berupa mitos populer yang dipatahkan · nada jenaka tapi ngena",
+    "3. lensa metafora \"ruang angkasa & roket\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada serius tapi santai",
+    "4. lensa metafora \"tangga darurat\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"sepak bola\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai"
+  ],
+  "kapur": [
+    "1. lensa metafora \"perjalanan & peta\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"laut & ombak\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada hangat seperti kakak",
+    "3. lensa metafora \"gunung & pendakian\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"cuaca & badai\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"tangga darurat\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai"
+  ],
+  "isometrik": [
+    "1. lensa metafora \"lalu lintas & lampu merah\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada hangat seperti kakak",
+    "2. lensa metafora \"balon udara\" · hook berupa pengakuan jujur yang relatable · nada tegas seperti pelatih",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa perintah singkat 1-3 kata · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"musik & ritme drum\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"lari maraton\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi"
+  ],
+  "uiweb": [
+    "1. lensa metafora \"perjalanan & peta\" · hook berupa skenario \"bayangkan kalau...\" · nada jenaka tapi ngena",
+    "2. lensa metafora \"cuaca & badai\" · hook berupa pengakuan jujur yang relatable · nada hangat seperti kakak",
+    "3. lensa metafora \"tukang bangunan\" · hook berupa tantangan langsung ke penonton · nada serius tapi santai",
+    "4. lensa metafora \"es batu & suhu\" · hook berupa mitos populer yang dipatahkan · nada hangat seperti kakak",
+    "5. lensa metafora \"film & sutradara\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak"
+  ],
+  "infopop": [
+    "1. lensa metafora \"ruang angkasa & roket\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada serius tapi santai",
+    "2. lensa metafora \"gunung & pendakian\" · hook berupa pengakuan jujur yang relatable · nada hangat seperti kakak",
+    "3. lensa metafora \"kereta & stasiun\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai",
+    "4. lensa metafora \"ponsel & notifikasi\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"sekolah & ujian\" · hook berupa angka atau fakta yang mengejutkan · nada tenang seperti ngobrol malam"
+  ],
+  "tenang": [
+    "1. lensa metafora \"bangunan & fondasi\" · hook berupa angka atau fakta yang mengejutkan · nada tegas seperti pelatih",
+    "2. lensa metafora \"lari maraton\" · hook berupa pengakuan jujur yang relatable · nada hangat seperti kakak",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai",
+    "4. lensa metafora \"tukang bangunan\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"cuaca & badai\" · hook berupa perintah singkat 1-3 kata · nada serius tapi santai"
+  ],
+  "kinetik": [
+    "1. lensa metafora \"tukang bangunan\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada hangat seperti kakak",
+    "2. lensa metafora \"balon udara\" · hook berupa pengakuan jujur yang relatable · nada serius tapi santai",
+    "3. lensa metafora \"kode & bug\" · hook berupa skenario \"bayangkan kalau...\" · nada tegas seperti pelatih",
+    "4. lensa metafora \"lalu lintas & lampu merah\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "5. lensa metafora \"gym & angkat beban\" · hook berupa percakapan imajiner dengan diri sendiri · nada serius tapi santai"
+  ],
+  "neongame": [
+    "1. lensa metafora \"perjalanan & peta\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"ojek online & rute\" · hook berupa pengakuan jujur yang relatable · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"pasar & tawar-menawar\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tegas seperti pelatih",
+    "4. lensa metafora \"game & naik level\" · hook berupa tantangan langsung ke penonton · nada hangat seperti kakak",
+    "5. lensa metafora \"sinyal & wifi\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi"
+  ],
+  "pitch": [
+    "1. lensa metafora \"kompas & arah\" · hook berupa pengakuan jujur yang relatable · nada serius tapi santai",
+    "2. lensa metafora \"pesawat kertas\" · hook berupa percakapan imajiner dengan diri sendiri · nada jenaka tapi ngena",
+    "3. lensa metafora \"balon udara\" · hook berupa perintah singkat 1-3 kata · nada serius tapi santai",
+    "4. lensa metafora \"bangunan & fondasi\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada jenaka tapi ngena",
+    "5. lensa metafora \"berkebun & benih\" · hook berupa skenario \"bayangkan kalau...\" · nada tenang seperti ngobrol malam"
+  ],
+  "carakerja": [
+    "1. lensa metafora \"domino\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada jenaka tapi ngena",
+    "2. lensa metafora \"gunung & pendakian\" · hook berupa skenario \"bayangkan kalau...\" · nada hangat seperti kakak",
+    "3. lensa metafora \"sepak bola\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"menggambar & sketsa\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada jenaka tapi ngena",
+    "5. lensa metafora \"gym & angkat beban\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada serius tapi santai"
+  ],
+  "diorama": [
+    "1. lensa metafora \"puzzle & kepingan\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "2. lensa metafora \"tukang bangunan\" · hook berupa tantangan langsung ke penonton · nada serius tapi santai",
+    "3. lensa metafora \"cuaca & badai\" · hook berupa perintah singkat 1-3 kata · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"game & naik level\" · hook berupa mitos populer yang dipatahkan · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"gym & angkat beban\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam"
+  ],
+  "aurora": [
+    "1. lensa metafora \"catur & strategi\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"tukang bangunan\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "3. lensa metafora \"film & sutradara\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "4. lensa metafora \"dapur & memasak\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "5. lensa metafora \"pesawat kertas\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi"
+  ],
+  "pixelbook": [
+    "1. lensa metafora \"sekolah & ujian\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada serius tapi santai",
+    "2. lensa metafora \"perjalanan & peta\" · hook berupa mitos populer yang dipatahkan · nada tegas seperti pelatih",
+    "3. lensa metafora \"kode & bug\" · hook berupa perintah singkat 1-3 kata · nada jenaka tapi ngena",
+    "4. lensa metafora \"ponsel & notifikasi\" · hook berupa angka atau fakta yang mengejutkan · nada jenaka tapi ngena",
+    "5. lensa metafora \"pasar & tawar-menawar\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam"
+  ],
+  "reel": [
+    "1. lensa metafora \"cuaca & badai\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "2. lensa metafora \"kode & bug\" · hook berupa percakapan imajiner dengan diri sendiri · nada hangat seperti kakak",
+    "3. lensa metafora \"ponsel & notifikasi\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada serius tapi santai",
+    "4. lensa metafora \"laut & ombak\" · hook berupa skenario \"bayangkan kalau...\" · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"tukang bangunan\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi"
+  ],
+  "ruang": [
+    "1. lensa metafora \"kamera & fokus\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"tukang bangunan\" · hook berupa angka atau fakta yang mengejutkan · nada jenaka tapi ngena",
+    "3. lensa metafora \"lilin & korek api\" · hook berupa pengakuan jujur yang relatable · nada hangat seperti kakak",
+    "4. lensa metafora \"magnet & tarik-menarik\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "5. lensa metafora \"berkebun & benih\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi"
+  ],
+  "produk": [
+    "1. lensa metafora \"ponsel & notifikasi\" · hook berupa tantangan langsung ke penonton · nada tegas seperti pelatih",
+    "2. lensa metafora \"cuaca & badai\" · hook berupa percakapan imajiner dengan diri sendiri · nada jenaka tapi ngena",
+    "3. lensa metafora \"bengkel & mesin\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "4. lensa metafora \"domino\" · hook berupa mitos populer yang dipatahkan · nada tegas seperti pelatih",
+    "5. lensa metafora \"sekolah & ujian\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi"
+  ],
+  "heboh": [
+    "1. lensa metafora \"balon udara\" · hook berupa skenario \"bayangkan kalau...\" · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"baterai & HP\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada hangat seperti kakak",
+    "3. lensa metafora \"uang receh & celengan\" · hook berupa percakapan imajiner dengan diri sendiri · nada serius tapi santai",
+    "4. lensa metafora \"parasut\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "5. lensa metafora \"kunci & pintu\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada serius tapi santai"
+  ],
+  "edukasi": [
+    "1. lensa metafora \"parasut\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"tukang bangunan\" · hook berupa pengakuan jujur yang relatable · nada serius tapi santai",
+    "3. lensa metafora \"kode & bug\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "4. lensa metafora \"cuaca & badai\" · hook berupa percakapan imajiner dengan diri sendiri · nada serius tapi santai",
+    "5. lensa metafora \"musik & ritme drum\" · hook berupa perintah singkat 1-3 kata · nada tenang seperti ngobrol malam"
+  ],
+  "garis": [
+    "1. lensa metafora \"cuaca & badai\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"puzzle & kepingan\" · hook berupa perintah singkat 1-3 kata · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"sinyal & wifi\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai",
+    "4. lensa metafora \"lilin & korek api\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"kereta & stasiun\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada hangat seperti kakak"
+  ],
+  "cahaya": [
+    "1. lensa metafora \"pasar & tawar-menawar\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"musik & ritme drum\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"gunung & pendakian\" · hook berupa pengakuan jujur yang relatable · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"menggambar & sketsa\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "5. lensa metafora \"gym & angkat beban\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam"
+  ],
+  "rasi": [
+    "1. lensa metafora \"kamera & fokus\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai",
+    "2. lensa metafora \"cuaca & badai\" · hook berupa mitos populer yang dipatahkan · nada serius tapi santai",
+    "3. lensa metafora \"gunung & pendakian\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"tangga darurat\" · hook berupa perintah singkat 1-3 kata · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"dapur & memasak\" · hook berupa percakapan imajiner dengan diri sendiri · nada hangat seperti kakak"
+  ],
+  "belah": [
+    "1. lensa metafora \"film & sutradara\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak",
+    "2. lensa metafora \"kode & bug\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"tukang bangunan\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"sepak bola\" · hook berupa mitos populer yang dipatahkan · nada tegas seperti pelatih",
+    "5. lensa metafora \"warung kopi\" · hook berupa percakapan imajiner dengan diri sendiri · nada hangat seperti kakak"
+  ],
+  "tiket": [
+    "1. lensa metafora \"dapur & memasak\" · hook berupa skenario \"bayangkan kalau...\" · nada hangat seperti kakak",
+    "2. lensa metafora \"kode & bug\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tegas seperti pelatih",
+    "3. lensa metafora \"kompas & arah\" · hook berupa pengakuan jujur yang relatable · nada hangat seperti kakak",
+    "4. lensa metafora \"uang receh & celengan\" · hook berupa tantangan langsung ke penonton · nada serius tapi santai",
+    "5. lensa metafora \"menggambar & sketsa\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak"
+  ],
+  "panduan": [
+    "1. lensa metafora \"pesawat kertas\" · hook berupa perintah singkat 1-3 kata · nada jenaka tapi ngena",
+    "2. lensa metafora \"puzzle & kepingan\" · hook berupa pengakuan jujur yang relatable · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"es batu & suhu\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai",
+    "4. lensa metafora \"lalu lintas & lampu merah\" · hook berupa skenario \"bayangkan kalau...\" · nada jenaka tapi ngena",
+    "5. lensa metafora \"ponsel & notifikasi\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi"
+  ],
+  "lentera": [
+    "1. lensa metafora \"puzzle & kepingan\" · hook berupa angka atau fakta yang mengejutkan · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"menggambar & sketsa\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada jenaka tapi ngena",
+    "3. lensa metafora \"ojek online & rute\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada hangat seperti kakak",
+    "4. lensa metafora \"kompas & arah\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"berkebun & benih\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi"
+  ],
+  "nurmalam": [
+    "1. lensa metafora \"bangunan & fondasi\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "2. lensa metafora \"ponsel & notifikasi\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "3. lensa metafora \"menggambar & sketsa\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"bengkel & mesin\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "5. lensa metafora \"cuaca & badai\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada serius tapi santai"
+  ],
+  "garisemas": [
+    "1. lensa metafora \"sinyal & wifi\" · hook berupa mitos populer yang dipatahkan · nada jenaka tapi ngena",
+    "2. lensa metafora \"kereta & stasiun\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"pasar & tawar-menawar\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak",
+    "4. lensa metafora \"kunci & pintu\" · hook berupa tantangan langsung ke penonton · nada serius tapi santai",
+    "5. lensa metafora \"es batu & suhu\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada serius tapi santai"
+  ],
+  "kotamalam": [
+    "1. lensa metafora \"menggambar & sketsa\" · hook berupa mitos populer yang dipatahkan · nada hangat seperti kakak",
+    "2. lensa metafora \"gym & angkat beban\" · hook berupa skenario \"bayangkan kalau...\" · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"cuaca & badai\" · hook berupa percakapan imajiner dengan diri sendiri · nada jenaka tapi ngena",
+    "4. lensa metafora \"sinyal & wifi\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"parasut\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada jenaka tapi ngena"
+  ],
+  "kapurmalam": [
+    "1. lensa metafora \"perjalanan & peta\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak",
+    "2. lensa metafora \"sinyal & wifi\" · hook berupa percakapan imajiner dengan diri sendiri · nada hangat seperti kakak",
+    "3. lensa metafora \"film & sutradara\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"kereta & stasiun\" · hook berupa mitos populer yang dipatahkan · nada serius tapi santai",
+    "5. lensa metafora \"es batu & suhu\" · hook berupa skenario \"bayangkan kalau...\" · nada blak-blakan tanpa basa-basi"
+  ],
+  "hitunghari": [
+    "1. lensa metafora \"berkebun & benih\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"bangunan & fondasi\" · hook berupa perintah singkat 1-3 kata · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"menggambar & sketsa\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"film & sutradara\" · hook berupa mitos populer yang dipatahkan · nada jenaka tapi ngena",
+    "5. lensa metafora \"gunung & pendakian\" · hook berupa angka atau fakta yang mengejutkan · nada jenaka tapi ngena"
+  ],
+  "meteran": [
+    "1. lensa metafora \"kunci & pintu\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"bengkel & mesin\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai",
+    "3. lensa metafora \"ponsel & notifikasi\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada jenaka tapi ngena",
+    "4. lensa metafora \"lilin & korek api\" · hook berupa perintah singkat 1-3 kata · nada serius tapi santai",
+    "5. lensa metafora \"kode & bug\" · hook berupa tantangan langsung ke penonton · nada tegas seperti pelatih"
+  ],
+  "sinar": [
+    "1. lensa metafora \"pesawat kertas\" · hook berupa angka atau fakta yang mengejutkan · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"perjalanan & peta\" · hook berupa tantangan langsung ke penonton · nada tegas seperti pelatih",
+    "3. lensa metafora \"parasut\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "4. lensa metafora \"film & sutradara\" · hook berupa pengakuan jujur yang relatable · nada tegas seperti pelatih",
+    "5. lensa metafora \"balon udara\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi"
+  ],
+  "petang": [
+    "1. lensa metafora \"kereta & stasiun\" · hook berupa perintah singkat 1-3 kata · nada serius tapi santai",
+    "2. lensa metafora \"ponsel & notifikasi\" · hook berupa angka atau fakta yang mengejutkan · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"jam pasir & waktu\" · hook berupa skenario \"bayangkan kalau...\" · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"tangga darurat\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada jenaka tapi ngena",
+    "5. lensa metafora \"domino\" · hook berupa tantangan langsung ke penonton · nada hangat seperti kakak"
+  ],
+  "diari": [
+    "1. lensa metafora \"bangunan & fondasi\" · hook berupa mitos populer yang dipatahkan · nada hangat seperti kakak",
+    "2. lensa metafora \"baterai & HP\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"lilin & korek api\" · hook berupa percakapan imajiner dengan diri sendiri · nada hangat seperti kakak",
+    "4. lensa metafora \"domino\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"ponsel & notifikasi\" · hook berupa angka atau fakta yang mengejutkan · nada serius tapi santai"
+  ],
+  "relief": [
+    "1. lensa metafora \"lalu lintas & lampu merah\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada jenaka tapi ngena",
+    "2. lensa metafora \"sinyal & wifi\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"kereta & stasiun\" · hook berupa angka atau fakta yang mengejutkan · nada jenaka tapi ngena",
+    "4. lensa metafora \"sekolah & ujian\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"magnet & tarik-menarik\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam"
+  ],
+  "simulasi": [
+    "1. lensa metafora \"jam pasir & waktu\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "2. lensa metafora \"ruang angkasa & roket\" · hook berupa mitos populer yang dipatahkan · nada jenaka tapi ngena",
+    "3. lensa metafora \"bengkel & mesin\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak",
+    "4. lensa metafora \"gym & angkat beban\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tegas seperti pelatih",
+    "5. lensa metafora \"kereta & stasiun\" · hook berupa skenario \"bayangkan kalau...\" · nada serius tapi santai"
+  ],
+  "sobekan": [
+    "1. lensa metafora \"lari maraton\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "2. lensa metafora \"ruang angkasa & roket\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"kunci & pintu\" · hook berupa tantangan langsung ke penonton · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"jam pasir & waktu\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"kode & bug\" · hook berupa perintah singkat 1-3 kata · nada hangat seperti kakak"
+  ],
+  "maket": [
+    "1. lensa metafora \"tangga darurat\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada hangat seperti kakak",
+    "2. lensa metafora \"uang receh & celengan\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada serius tapi santai",
+    "3. lensa metafora \"kode & bug\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tegas seperti pelatih",
+    "4. lensa metafora \"kereta & stasiun\" · hook berupa mitos populer yang dipatahkan · nada jenaka tapi ngena",
+    "5. lensa metafora \"sinyal & wifi\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak"
+  ],
+  "andai": [
+    "1. lensa metafora \"lalu lintas & lampu merah\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada serius tapi santai",
+    "2. lensa metafora \"baterai & HP\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"jam pasir & waktu\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"bengkel & mesin\" · hook berupa tantangan langsung ke penonton · nada serius tapi santai",
+    "5. lensa metafora \"es batu & suhu\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tegas seperti pelatih"
+  ],
+  "coretan": [
+    "1. lensa metafora \"dapur & memasak\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi",
+    "2. lensa metafora \"film & sutradara\" · hook berupa tantangan langsung ke penonton · nada hangat seperti kakak",
+    "3. lensa metafora \"kunci & pintu\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"lilin & korek api\" · hook berupa angka atau fakta yang mengejutkan · nada tegas seperti pelatih",
+    "5. lensa metafora \"lari maraton\" · hook berupa skenario \"bayangkan kalau...\" · nada blak-blakan tanpa basa-basi"
+  ],
+  "robekan": [
+    "1. lensa metafora \"sepak bola\" · hook berupa perintah singkat 1-3 kata · nada jenaka tapi ngena",
+    "2. lensa metafora \"film & sutradara\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"pesawat kertas\" · hook berupa pengakuan jujur yang relatable · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"kompas & arah\" · hook berupa tantangan langsung ke penonton · nada serius tapi santai",
+    "5. lensa metafora \"puzzle & kepingan\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam"
+  ],
+  "pelita": [
+    "1. lensa metafora \"kamera & fokus\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada serius tapi santai",
+    "2. lensa metafora \"dapur & memasak\" · hook berupa pengakuan jujur yang relatable · nada jenaka tapi ngena",
+    "3. lensa metafora \"kunci & pintu\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "4. lensa metafora \"berkebun & benih\" · hook berupa tantangan langsung ke penonton · nada hangat seperti kakak",
+    "5. lensa metafora \"bengkel & mesin\" · hook berupa angka atau fakta yang mengejutkan · nada tenang seperti ngobrol malam"
+  ],
+  "kios": [
+    "1. lensa metafora \"ruang angkasa & roket\" · hook berupa skenario \"bayangkan kalau...\" · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"warung kopi\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada tegas seperti pelatih",
+    "3. lensa metafora \"kamera & fokus\" · hook berupa perintah singkat 1-3 kata · nada serius tapi santai",
+    "4. lensa metafora \"sepak bola\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada tenang seperti ngobrol malam",
+    "5. lensa metafora \"balon udara\" · hook berupa tantangan langsung ke penonton · nada blak-blakan tanpa basa-basi"
+  ],
+  "situs": [
+    "1. lensa metafora \"es batu & suhu\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "2. lensa metafora \"parasut\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih",
+    "3. lensa metafora \"berkebun & benih\" · hook berupa skenario \"bayangkan kalau...\" · nada hangat seperti kakak",
+    "4. lensa metafora \"sinyal & wifi\" · hook berupa pengakuan jujur yang relatable · nada hangat seperti kakak",
+    "5. lensa metafora \"tangga darurat\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam"
+  ],
+  "oneline": [
+    "1. lensa metafora \"tukang bangunan\" · hook berupa mitos populer yang dipatahkan · nada serius tapi santai",
+    "2. lensa metafora \"kamera & fokus\" · hook berupa pertanyaan menohok yang bikin penonton merasa tersindir · nada jenaka tapi ngena",
+    "3. lensa metafora \"gunung & pendakian\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi",
+    "4. lensa metafora \"magnet & tarik-menarik\" · hook berupa angka atau fakta yang mengejutkan · nada hangat seperti kakak",
+    "5. lensa metafora \"es batu & suhu\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada hangat seperti kakak"
+  ],
+  "auto": [
+    "1. lensa metafora \"sepak bola\" · hook berupa angka atau fakta yang mengejutkan · nada tegas seperti pelatih",
+    "2. lensa metafora \"lalu lintas & lampu merah\" · hook berupa tantangan langsung ke penonton · nada tenang seperti ngobrol malam",
+    "3. lensa metafora \"kamera & fokus\" · hook berupa percakapan imajiner dengan diri sendiri · nada jenaka tapi ngena",
+    "4. lensa metafora \"cuaca & badai\" · hook berupa pengakuan jujur yang relatable · nada serius tapi santai",
+    "5. lensa metafora \"pesawat kertas\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada blak-blakan tanpa basa-basi"
+  ],
+  "auto-new": [
+    "1. lensa metafora \"kode & bug\" · hook berupa percakapan imajiner dengan diri sendiri · nada tenang seperti ngobrol malam",
+    "2. lensa metafora \"balon udara\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada tegas seperti pelatih",
+    "3. lensa metafora \"laut & ombak\" · hook berupa mitos populer yang dipatahkan · nada tegas seperti pelatih",
+    "4. lensa metafora \"pesawat kertas\" · hook berupa kontradiksi tegas (\"Berhenti X. Mulai Y.\") · nada hangat seperti kakak",
+    "5. lensa metafora \"es batu & suhu\" · hook berupa pengakuan jujur yang relatable · nada serius tapi santai"
+  ],
+  "shared:shsnyy1": [
+    "1. lensa metafora \"kamera & fokus\" · hook berupa perintah singkat 1-3 kata · nada jenaka tapi ngena",
+    "2. lensa metafora \"kunci & pintu\" · hook berupa percakapan imajiner dengan diri sendiri · nada blak-blakan tanpa basa-basi",
+    "3. lensa metafora \"lilin & korek api\" · hook berupa pengakuan jujur yang relatable · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"lalu lintas & lampu merah\" · hook berupa angka atau fakta yang mengejutkan · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"domino\" · hook berupa mitos populer yang dipatahkan · nada blak-blakan tanpa basa-basi"
+  ],
+  "shared:st6rz69": [
+    "1. lensa metafora \"tangga darurat\" · hook berupa skenario \"bayangkan kalau...\" · nada tegas seperti pelatih",
+    "2. lensa metafora \"kereta & stasiun\" · hook berupa tantangan langsung ke penonton · nada jenaka tapi ngena",
+    "3. lensa metafora \"sekolah & ujian\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada tenang seperti ngobrol malam",
+    "4. lensa metafora \"berkebun & benih\" · hook berupa pengakuan jujur yang relatable · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"ponsel & notifikasi\" · hook berupa perintah singkat 1-3 kata · nada tegas seperti pelatih"
+  ],
+  "shared:qy0g85m": [
+    "1. lensa metafora \"film & sutradara\" · hook berupa angka atau fakta yang mengejutkan · nada jenaka tapi ngena",
+    "2. lensa metafora \"mie instan vs masakan rumahan\" · hook berupa pengakuan jujur yang relatable · nada jenaka tapi ngena",
+    "3. lensa metafora \"pesawat kertas\" · hook berupa skenario \"bayangkan kalau...\" · nada jenaka tapi ngena",
+    "4. lensa metafora \"bangunan & fondasi\" · hook berupa kalimat yang dibalik di akhir (plot twist) · nada blak-blakan tanpa basa-basi",
+    "5. lensa metafora \"catur & strategi\" · hook berupa tantangan langsung ke penonton · nada hangat seperti kakak"
+  ]
+}
